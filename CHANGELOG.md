@@ -9,6 +9,10 @@ update (`go run ./tools/notes <version>`).
 
 ## [Unreleased]
 
+### Changed
+
+- golang.org/x/sys v0.51.0 (was v0.50.0).
+
 ## [0.1.2] - 2026-11-10
 
 ### Changed
