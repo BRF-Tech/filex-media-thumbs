@@ -100,6 +100,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-media-thumbs/releases/download/{tag}/plugin.wasm",
-    "sha256": "b7feb9535f92f2b96d5e21ac88eab4db40e6b294045ac0aa9740d5c1675a6cab"
+    "sha256": "b0ec17bd41ce2758c4341592783403e407080e8b51e7b728c941650a1a5cfa69"
   }
 }
