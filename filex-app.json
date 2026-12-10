@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "media-thumbs",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "filex": ">=0.50.0",
   "label": {
     "en": "Media Thumb Engine",
@@ -100,6 +100,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-media-thumbs/releases/download/{tag}/plugin.wasm",
-    "sha256": "5b3a27067f337b25bf017d0d5db959895ccd1bedad43a09a7f87127952bcd988"
+    "sha256": "591fa6390fd9ff7eab132459503588849274f18abcb034e997198ca7782c2d1f"
   }
 }
